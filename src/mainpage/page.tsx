@@ -4,6 +4,8 @@ import { useState } from "react";
 import DashboardHeader from "./components/DashboardHeader";
 import OverviewDashboard from "./components/OverviewDashboard";
 import WalletDashboard from "./components/WalletDashboard";
+import AnalyticsDashboard from "./components/AnalyticsDashboard";
+import TransactionsDashboard from "./components/TransactionsDashboard";
 
 export default function MainPage() {
   const [menuIndexSelect, setMenuIndexSelected] = useState(0);
@@ -29,10 +31,10 @@ export default function MainPage() {
           <WalletDashboard />
         </div>
         <div id="item3" className="carousel-item w-full">
-          c
+          <AnalyticsDashboard />
         </div>
         <div id="item4" className="carousel-item w-full">
-          d
+          <TransactionsDashboard />
         </div>
       </div>
     </div>
